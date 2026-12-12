@@ -1,5 +1,7 @@
 # The Super Prime MCP server
 
+[![The Super Prime MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.thesuperprime/property-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.thesuperprime/property-search)
+
 <!-- mcp-name: com.thesuperprime/property-search -->
 
 The official MCP (Model Context Protocol) server for [The Super Prime](https://thesuperprime.com), an international publication on prime and super-prime real estate.
