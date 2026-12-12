@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.thesuperprime/property-search",
+  "title": "The Super Prime",
+  "description": "Search prime and super-prime homes, local area data and market research. Free and read-only.",
+  "version": "1.7.3",
+  "websiteUrl": "https://thesuperprime.com/ai/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thesuperprime.com/wp-json/tsp/v1/mcp"
+    }
+  ]
+}
